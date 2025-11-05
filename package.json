@@ -1,0 +1,15 @@
+{
+  "name": "wifi-backend",
+  "version": "1.0.0",
+  "main": "presence-server.js",
+  "scripts": {
+    "start": "node presence-server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "WebSocket presence server for WiFi device discovery",
+  "dependencies": {
+    "ws": "^8.18.3"
+  }
+}
